@@ -1,0 +1,185 @@
+/* Configuración general */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style: none;
+}
+
+/* Estructura principal */
+.container {
+    display: flex;
+}
+
+.content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+/* Encabezado del contenido */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Panel lateral */
+.sidebar {
+    width: 220px;
+    background-color: #333;
+    color: #fff;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    flex-grow: 1;
+}
+
+.sidebar ul a li {
+    color: #fff;
+    padding: 10px 0;
+    font-size: 24px;
+}
+
+.sidebar-footer {
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-footer h3 {
+    margin: 0 0 15px 0;
+    font-size: 0.9em;
+    font-weight: normal;
+}
+
+.logout-link {
+    display: block;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    text-align: center;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+.logout-link:hover {
+    background-color: rgba(255, 0, 0, 0.5);
+}
+
+/* Estilo de las tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #d1cece;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(32, 32, 32, .3);
+    text-align: center;
+}
+
+th, td {
+    padding: 12px;
+}
+
+th {
+    background-color: #302f2f;
+    color: #d1cece;
+}
+
+/* Estilo de los formularios */
+.edit-form {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.edit-form h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* Estilo para los botones */
+.btn-save, .btn-cancel, .btn-add {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-save {
+    background-color: #28a745;
+}
+
+.btn-cancel {
+    background-color: #6c757d;
+}
+
+.btn-add {
+    background-color: #007bff;
+}
+
